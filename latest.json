@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 274,
-  "notes": "The Plan now says when it looks like you worked without tracking it: files changed in a project's linked folder become one line you can record with a press or dismiss for good. It reads modification dates only, never opens a file, and nothing reaches the timesheet without a yes.",
+  "build": 276,
+  "notes": "A suggestion on the Plan now offers two readings of the same evidence: what the file saves prove, and everything since your last entry stopped. Neither is assumed - you pick the one that is true.",
   "url": "https://tempo.jacob.fyi",
-  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-274/Tempo.dmg"
+  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-276/Tempo.dmg"
 }
