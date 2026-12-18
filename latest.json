@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 265,
-  "notes": "A past day in the Plan now shows what it carried, instead of looking empty once today moved on, and time tracked against a project puts that project on the day with the hours worked. A task ticked after carrying over stays where you finished it rather than vanishing.",
+  "build": 272,
+  "notes": "The day's note is now on the day in the Plan, beside its tasks and hours, so writing one no longer means leaving for the Notes tab. A client's row in the Report can start their invoice. The Backlog slides in rather than appearing.",
   "url": "https://tempo.jacob.fyi",
-  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-265/Tempo.dmg"
+  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-272/Tempo.dmg"
 }

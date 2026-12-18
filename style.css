@@ -169,6 +169,20 @@ figcaption {
 .facts ul { margin: 0; padding-left: var(--space-6); color: var(--text-muted); max-width: 65ch; }
 .facts li { margin-bottom: var(--space-2); }
 
+/* Dated changes, newest first. Same two-column claim rows as the section above,
+   because a date and a sentence is the same shape as a term and its definition -
+   one set of rules rather than a second that drifts from it. Placed after the
+   pitch: a first visit does not need a changelog, and a return visit is looking
+   for exactly this. */
+.updates { padding: var(--space-8) 0 var(--space-12); border-top: 1px solid var(--border); }
+.updates h2 { font-size: var(--step-1); margin-bottom: var(--space-4); }
+.updates dl { margin-left: clamp(0px, 5vw, var(--space-16)); }
+.updates code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  color: var(--text);
+}
+
 footer {
   padding: var(--space-8) 0 var(--space-16);
   border-top: 1px solid var(--border);
