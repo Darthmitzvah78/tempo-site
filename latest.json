@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 259,
-  "notes": "Typing a time into a timesheet entry now takes, however you leave the field: it used to be thrown away unless you pressed Return. The time sits beside the date instead of inside the calendar, and the duration can be typed - 1h 30m - with the end time following.",
+  "build": 265,
+  "notes": "A past day in the Plan now shows what it carried, instead of looking empty once today moved on, and time tracked against a project puts that project on the day with the hours worked. A task ticked after carrying over stays where you finished it rather than vanishing.",
   "url": "https://tempo.jacob.fyi",
-  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-259/Tempo.dmg"
+  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-265/Tempo.dmg"
 }
