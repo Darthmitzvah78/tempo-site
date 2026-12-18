@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 278,
-  "notes": "Tempo can update itself. Press Update and restart in Settings: it downloads the release, checks it is signed by the same developer and notarised by Apple, puts it in place and reopens. The copy you were running is kept until the new one is standing, and the manual download is still there if you prefer it.",
+  "build": 280,
+  "notes": "The Invoices page shows the year's money: what you invoiced and what was paid. The Report counts hours, so a project priced as a fixed fee never appeared there however much it was worth.",
   "url": "https://tempo.jacob.fyi",
-  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-278/Tempo.dmg"
+  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-280/Tempo.dmg"
 }
