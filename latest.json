@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 272,
-  "notes": "The day's note is now on the day in the Plan, beside its tasks and hours, so writing one no longer means leaving for the Notes tab. A client's row in the Report can start their invoice. The Backlog slides in rather than appearing.",
+  "build": 274,
+  "notes": "The Plan now says when it looks like you worked without tracking it: files changed in a project's linked folder become one line you can record with a press or dismiss for good. It reads modification dates only, never opens a file, and nothing reaches the timesheet without a yes.",
   "url": "https://tempo.jacob.fyi",
-  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-272/Tempo.dmg"
+  "dmg": "https://github.com/Darthmitzvah78/tempo-site/releases/download/build-274/Tempo.dmg"
 }
